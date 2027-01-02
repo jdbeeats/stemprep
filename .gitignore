@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+
+# Audio does not belong in the repository
+demo_session*/
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
